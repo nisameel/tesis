@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+credentials
+*.json.key
+# Data raster besar tidak disimpan di Git
+*.tif
+*.tiff
+outputs/
