@@ -1,0 +1,5 @@
+﻿tahun;level;n_citra;n_obs_rata2;n_obs_min;NDVI_rata2;NDBI_rata2;MNDWI_rata2;musim;cs_threshold;aoi
+2017;TOA;20;6.22;1;0.64;-0.2982;-0.2524;06-01..09-30;0.6;kotak batas sementara
+2019;SR;49;18.63;10;0.7394;-0.268;-0.491;06-01..09-30;0.6;kotak batas sementara
+2022;SR;32;9.6;1;0.7426;-0.3507;-0.3853;06-01..09-30;0.6;kotak batas sementara
+2025;SR;41;13.73;3;0.8079;-0.3242;-0.5118;06-01..09-30;0.6;kotak batas sementara
